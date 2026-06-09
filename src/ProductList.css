@@ -1,0 +1,129 @@
+.product-grid {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  background-color: #f9f9f9;
+  min-height: calc(100vh - 98px);
+}
+
+.product-grid h1 {
+  text-align: center;
+  margin: 30px 0 20px;
+  color: #2e7d32;
+  border-bottom: 2px solid #2e7d32;
+  display: inline-block;
+  padding-bottom: 6px;
+}
+
+.product-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 24px;
+  width: 100%;
+}
+
+.product-card {
+  background-color: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  width: 300px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+.product-title {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 12px;
+  color: #333;
+}
+
+.product-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 12px;
+}
+
+.product-price {
+  font-size: 18px;
+  font-weight: bold;
+  color: #2e7d32;
+  margin-bottom: 8px;
+}
+
+.product-description {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 16px;
+  flex-grow: 1;
+}
+
+.product-button {
+  background-color: #4caf50;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  width: 100%;
+  font-size: 15px;
+  transition: background-color 0.3s ease;
+}
+
+.product-button:hover:not(:disabled) {
+  background-color: #3d8b40;
+}
+
+/* Disabled / grayed-out state after the item is added */
+.product-button.added-to-cart,
+.product-button:disabled {
+  background-color: #9e9e9e;
+  cursor: not-allowed;
+}
+
+/* ---------- Navbar ---------- */
+.navbar .luxury {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.navbar .luxury img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: #fff;
+}
+
+.navbar a {
+  text-decoration: none;
+}
+
+.cart-icon-wrapper {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+
+.cart_quantity_count {
+  position: absolute;
+  top: 6px;
+  right: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  color: #fff;
+}
